@@ -8,3 +8,5 @@ All three of these roles are represented by one user model.
 
 As mentioned, anonymous users can view the inspiration page and its subpages. Registered users can view the inspiration page and its subpages that represent different rooms and various components of a room that can be purchased from third party vendors as well as purchasing an instructable that allows individuals to make a similar product on their own. Registered users who are not sellers have the “become a seller” link in their profile. Once they select that link, they are now considered a seller and they will no longer see that link, instead they will see the “instructables” link. 
 
+At this moment, users do not have interaction with each other. Further development would allow a user to buy or add an instructable to their wishlist. 
+
